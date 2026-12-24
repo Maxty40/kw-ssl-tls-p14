@@ -1,0 +1,2 @@
+lab-tls-web  | 2026/12/23 23:23:07 [warn] 1#1: "ssl_stapling" ignored, issuer certificate not found for certificate "/etc/nginx/certs/server.crt"
+lab-tls-web  | nginx: [warn] "ssl_stapling" ignored, issuer certificate not found for certificate "/etc/nginx/certs/server.crt"

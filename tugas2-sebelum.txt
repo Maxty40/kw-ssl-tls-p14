@@ -1,0 +1,88 @@
+=== HTTP ===
+HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Wed, 23 Dec 2026 22:56:20 GMT
+Content-Type: text/html
+Content-Length: 348
+Last-Modified: Wed, 16 Dec 2026 09:46:54 GMT
+Connection: keep-alive
+ETag: "6b225e0e-15c"
+Accept-Ranges: bytes
+
+=== HTTPS ===
+HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Wed, 23 Dec 2026 22:56:20 GMT
+Content-Type: text/html
+Content-Length: 348
+Last-Modified: Wed, 16 Dec 2026 09:46:54 GMT
+Connection: keep-alive
+ETag: "6b225e0e-15c"
+Accept-Ranges: bytes
+
+=== LOGIN ===
+HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Wed, 23 Dec 2026 22:56:20 GMT
+Content-Type: application/octet-stream
+Content-Length: 9
+Connection: keep-alive
+Set-Cookie: session=abc123; Path=/
+
+login ok
+=== SERTIFIKAT ===
+CONNECTED(00000003)
+---
+Certificate chain
+ 0 s:CN=wrong-name.example
+   i:CN=wrong-name.example
+   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Dec 16 09:33:29 2026 GMT; NotAfter: Dec 16 09:33:29 2027 GMT
+---
+Server certificate
+-----BEGIN CERTIFICATE-----
+MIIDGzCCAgOgAwIBAgIUE9VaDpE8uUlaE8stZfc0vRge7aMwDQYJKoZIhvcNAQEL
+BQAwHTEbMBkGA1UEAwwSd3JvbmctbmFtZS5leGFtcGxlMB4XDTI2MTIxNjA5MzMy
+OVoXDTI3MTIxNjA5MzMyOVowHTEbMBkGA1UEAwwSd3JvbmctbmFtZS5leGFtcGxl
+MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArCcNBETokbMAWFQKuP0A
+Jl6yql7LHCnwRb5yEvzPHVZc13JUArqt9OxTXpDjOAbZvXCS/vcV4gjlA/fDiyNM
+nRzWhUngiMSZasm2abJo3eUGgeM2U9loYEnLSSP9yxWOot1Avmwkmdymq9lyvO1l
+PkyyacDlCNa0HMlbniruKI3BcOHXtJkIXhwFHMvQGZ7BWkLA/KUxuwvJneV64qD0
+zkfdYo5G3ou7M1Z0faf3LBvf2lUjuV+pMsNy8QI37kRi4Nj8Xl8TOfDFe7L6xKEN
+GY1Ed+00ns4ZCMZDEHT3k67G7hXf0vCy7RzTCCrstbw4ww2N6nmOwvGZIbopIhte
+iQIDAQABo1MwUTAdBgNVHQ4EFgQU8O1ouTiwleeIw33S+qHuT5novB4wHwYDVR0j
+BBgwFoAU8O1ouTiwleeIw33S+qHuT5novB4wDwYDVR0TAQH/BAUwAwEB/zANBgkq
+hkiG9w0BAQsFAAOCAQEAg/fuk4ZtREwncZmow1geVgCBjVLPqEDk5IlfW/dqbq0R
+FYLXeiQxJmDLuyRpaG5dSeQD02+1Ikrz/14mQwMHIRYz+Jzl8x8lxfOeFGFC6vRH
+epKd2wRlbXjLlhZpVxKzmOLCgHZ2FLLbAQ9Sd8w/xjZ0PZNcOcZBV03KWmiP5cg4
+em+N4mJ0mKl1jNmTHE3ktBqpD7ZlpQNwjMN0rB3+sEtweaC9YHS/zAkxphZ34ais
+QSIciW3u2/VnVOTc8QAvun0bzh+FDC0VP+HiH5l5eX0J6jm1axWPjjsA7ZEer8Sg
+9mL1EL5Bwgpz7F4vEfM4Q1NC0x+RYkGCL8MGrb8WFw==
+-----END CERTIFICATE-----
+subject=CN=wrong-name.example
+issuer=CN=wrong-name.example
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: rsa_pss_rsae_sha256
+Peer Temp Key: X25519, 253 bits
+---
+SSL handshake has read 1355 bytes and written 1617 bytes
+Verification error: self-signed certificate
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+=== tls1 ===
+00C3E147297F0000:error:0A0000BF:SSL routines:tls_setup_handshake:no protocols available:ssl/statem/statem_lib.c:155:
+New, (NONE), Cipher is (NONE)
+Protocol: TLSv1.3
+=== tls1_1 ===
+00E38951CA7F0000:error:0A0000BF:SSL routines:tls_setup_handshake:no protocols available:ssl/statem/statem_lib.c:155:
+New, (NONE), Cipher is (NONE)
+Protocol: TLSv1.3
+=== tls1_2 ===
+verify error:num=18:self-signed certificate
+Verification error: self-signed certificate
+New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384
+Protocol: TLSv1.2
+    Protocol  : TLSv1.2
+    Cipher    : ECDHE-RSA-AES256-GCM-SHA384

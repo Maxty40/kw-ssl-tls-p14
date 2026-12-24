@@ -1,0 +1,34 @@
+=== SERTIFIKAT ===
+subject=CN=localhost
+issuer=CN=localhost
+X509v3 Subject Alternative Name: 
+    DNS:localhost
+=== HTTPS ===
+HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Wed, 23 Dec 2026 23:23:18 GMT
+Content-Type: text/html
+Content-Length: 327
+Last-Modified: Wed, 23 Dec 2026 23:08:42 GMT
+Connection: keep-alive
+ETag: "6b2c547a-147"
+Strict-Transport-Security: max-age=300
+X-Content-Type-Options: nosniff
+Content-Security-Policy: default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'
+Accept-Ranges: bytes
+
+=== LOGIN ===
+HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Wed, 23 Dec 2026 23:23:18 GMT
+Content-Type: application/octet-stream
+Content-Length: 9
+Connection: keep-alive
+Strict-Transport-Security: max-age=300
+X-Content-Type-Options: nosniff
+Content-Security-Policy: default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'
+Set-Cookie: session=abc123; Path=/; Secure; HttpOnly; SameSite=Lax
+
+login ok
+=== STAPLING ===
+permission denied while trying to connect to the docker API at unix:///var/run/docker.sock
